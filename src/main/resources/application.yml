@@ -1,0 +1,4 @@
+spring:
+  quartz:
+    job-store-type: memory
+    overwrite-existing-jobs: true
